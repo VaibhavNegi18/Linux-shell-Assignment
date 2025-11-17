@@ -2,6 +2,7 @@
 This project contains a collection of Bash automation scripts created to simplify and automate common system tasks.
 The scripts include directory backup automation, file downloading, and system resource monitoring.
 These tools help users perform routine operations quickly, efficiently, and without manual effort.
+
 📂 Script Descriptions
 1. backup.sh
 A script that creates a timestamped backup of any directory you specify.
